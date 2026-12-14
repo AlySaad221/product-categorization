@@ -1,0 +1,10 @@
+pyspark==4.0.1
+pandas>=2.2,<3
+numpy
+pyarrow
+streamlit>=1.50
+plotly
+matplotlib
+python-docx
+python-pptx
+kagglehub

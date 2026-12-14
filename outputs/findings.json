@@ -1,0 +1,10 @@
+[
+  "Largest category: Girls' Clothing (28,619 products).",
+  "Highest median price: Computer Servers ($546.89).",
+  "Highest average rating: Gift Cards (4.83 stars).",
+  "Most units bought last month (as reported by the dataset): Kitchen & Dining.",
+  "Best sellers averaged 2,325.4 purchases last month vs 128.9 for other products.",
+  "Naive Bayes (smoothing=1.0) reached 67.6% test accuracy and 66.9% macro F1 over 243 categories (majority baseline accuracy: 0.4%).",
+  "Easiest category: Rain Umbrellas (F1 0.97). Hardest: Video Games (F1 0.10).",
+  "Most frequent confusion: 'Lighting & Ceiling Fans' predicted as 'Home Lighting & Ceiling Fans' (59 test products)."
+]

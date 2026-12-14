@@ -1,0 +1,87 @@
+{
+  "run_date": "2026-11-28 01:34",
+  "quick_run": false,
+  "dataset_url": "https://www.kaggle.com/datasets/asaniczka/amazon-products-dataset-2023-1-4m-products",
+  "spark_version": "4.0.1",
+  "raw_rows": 1426337,
+  "missing_values": {
+    "asin": 0,
+    "title": 0,
+    "imgUrl": 0,
+    "productURL": 0,
+    "stars": 0,
+    "reviews": 0,
+    "price": 0,
+    "listPrice": 0,
+    "category_id": 0,
+    "isBestSeller": 0,
+    "boughtInLastMonth": 0
+  },
+  "cleaning": {
+    "after_validation": 1426133,
+    "after_dedup": 1426133,
+    "zero_price_set_null": 32772,
+    "zero_stars_set_null": 131023
+  },
+  "kpis": {
+    "products": 1426133,
+    "categories": 248,
+    "avg_price": 44.38933634520497,
+    "avg_stars": 4.404082770335485,
+    "bought_last_month": 202504650,
+    "best_seller_pct": 0.5974197357469464
+  },
+  "correlations": [
+    {
+      "feature": "price",
+      "price": 1.0,
+      "stars": -0.0384,
+      "reviews": -0.0101,
+      "bought_last_month": -0.0275
+    },
+    {
+      "feature": "stars",
+      "price": -0.0384,
+      "stars": 1.0,
+      "reviews": 0.0192,
+      "bought_last_month": 0.0432
+    },
+    {
+      "feature": "reviews",
+      "price": -0.0101,
+      "stars": 0.0192,
+      "reviews": 1.0,
+      "bought_last_month": 0.1479
+    },
+    {
+      "feature": "bought_last_month",
+      "price": -0.0275,
+      "stars": 0.0432,
+      "reviews": 0.1479,
+      "bought_last_month": 1.0
+    }
+  ],
+  "model": {
+    "best_model": "Naive Bayes (smoothing=1.0)",
+    "categories_modelled": 243,
+    "split_sizes": {
+      "train": 126876,
+      "validation": 27186,
+      "test": 27197
+    },
+    "max_per_category": 800,
+    "min_per_category": 50,
+    "vocabulary_size": 20000,
+    "test": {
+      "accuracy": 0.6760304445343236,
+      "weighted_precision": 0.6721254678193336,
+      "weighted_recall": 0.6760304445343235,
+      "weighted_f1": 0.6690020289145296,
+      "macro_f1": 0.66947793860777,
+      "baseline_accuracy": 0.004412251351251976,
+      "top3_accuracy_on_sample": 0.8786666666666667,
+      "export_agreement_with_spark": 1.0,
+      "top3_sample_size": 3000
+    }
+  }
+}

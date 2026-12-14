@@ -1,0 +1,5 @@
+Put these two files in this folder:
+  amazon_products.csv
+  amazon_categories.csv
+Source: https://www.kaggle.com/datasets/asaniczka/amazon-products-dataset-2023-1-4m-products
+(or run: python run_pipeline.py --download)

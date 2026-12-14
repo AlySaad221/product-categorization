@@ -1,0 +1,249 @@
+category,products,avg_price,median_price,avg_stars,total_reviews,bought_last_month,best_seller_pct
+Girls' Clothing,28619,24.95,22.0,4.499,10866752,395700,0.489
+Boys' Clothing,24656,25.9,21.99,4.539,4195627,326000,0.41
+Toys & Games,20846,30.02,19.99,4.463,10020872,5858000,1.151
+Men's Shoes,19788,98.71,84.56,4.361,3294922,275350,0.273
+Women's Handbags,18937,56.58,34.2,4.431,6309252,525900,0.074
+Girls' Jewelry,18514,24.14,13.99,4.39,3625806,240750,0.13
+Men's Clothing,18251,45.84,32.5,4.413,1545329,1360700,0.641
+Men's Accessories,17675,43.21,22.95,4.432,511298,1223350,0.322
+Women's Clothing,17393,35.41,29.99,4.229,0,2797000,0.943
+Women's Jewelry,17005,31.36,15.9,4.365,0,1773300,0.347
+Travel Accessories,16159,20.26,13.99,4.502,0,680900,0.093
+Women's Shoes,15608,78.21,59.99,4.313,0,389800,0.243
+Home Storage & Organization,15437,53.93,23.99,4.453,0,5356200,0.771
+Women's Accessories,13921,33.54,16.99,4.407,0,1020500,0.345
+Men's Watches,12837,127.26,65.98,4.295,0,175300,0.062
+Girls' Shoes,10936,38.89,32.99,4.451,0,96200,0.311
+Boys' Jewelry,10868,15.97,11.99,4.39,3596,54900,0.055
+Backpacks,9578,53.01,33.5,4.45,0,122600,0.042
+"Foot, Hand & Nail Care Products",9535,13.6,9.95,4.342,14086149,3379300,0.923
+Sports & Outdoor Play Toys,9485,30.29,19.99,4.349,7147804,1220650,0.411
+Office Electronics,9480,112.92,46.97,4.339,7186663,1786850,0.369
+Automotive Performance Parts & Accessories,9418,107.24,65.6,4.416,0,27350,0.711
+Automotive Tires & Wheels,9396,42.33,23.99,4.347,3764841,720000,0.575
+Industrial Hardware,9364,19.13,12.0,4.432,1660055,104100,0.256
+"Painting, Drawing & Art Supplies",9346,17.67,12.99,4.541,0,2092300,0.599
+Light Bulbs,9254,23.32,16.8,4.4,5220932,28600,0.065
+Headphones & Earbuds,9242,54.37,25.99,4.053,9563968,34150,0.032
+"Lights, Bulbs & Indicators",9238,42.19,28.99,4.356,0,608250,0.476
+"Industrial Adhesives, Sealants & Lubricants",9084,30.82,15.0,4.307,2231817,266200,0.066
+Baby & Toddler Toys,9020,21.16,15.99,4.506,6698481,1475250,0.177
+Cat Supplies,8950,28.08,17.99,4.325,10573445,1858700,0.425
+Portable Audio & Video,8858,49.47,24.99,4.327,0,167400,0.564
+Baby Boys' Clothing & Shoes,8857,18.47,16.95,4.599,0,347550,0.666
+Televisions & Video Products,8823,42.08,15.99,4.387,13269924,104300,0.34
+Seasonal Décor,8810,26.55,18.99,4.388,0,728850,0.261
+Power Transmission Products,8777,19.75,11.29,4.46,0,37300,0.41
+"Hydraulics, Pneumatics & Plumbing",8723,31.37,13.56,4.436,0,65150,0.688
+Hair Care Products,8665,21.23,14.95,4.427,0,8008850,0.519
+Gift Wrapping Supplies,8664,14.48,12.99,4.598,0,701000,0.035
+Car Care,8658,27.3,16.99,4.284,2839,772100,0.358
+Abrasive & Finishing Products,8645,24.65,14.99,4.383,2808,160300,0.197
+Party Decorations,8611,13.79,11.99,4.518,55012,1107950,0.046
+Bath Products,8600,23.37,18.89,4.47,0,2455350,0.442
+Automotive Exterior Accessories,8536,29.51,16.99,4.455,5939614,1069750,1.148
+Wall Art,8527,20.46,15.0,4.503,0,187200,0.035
+Household Cleaning Supplies,8523,20.05,15.56,4.413,0,6875700,0.61
+Lighting & Ceiling Fans,8497,37.15,27.99,4.44,0,327850,0.541
+Motorcycle & Powersports,8486,32.39,20.88,4.359,0,408650,1.155
+Tablet Accessories,8466,26.02,18.99,4.355,0,7200,0.047
+Automotive Interior Accessories,8444,29.27,15.99,4.343,0,1382000,0.533
+Computer Components,8442,94.05,31.99,4.39,0,27550,0.142
+Makeup,8402,14.69,9.99,4.304,14429795,4158450,0.512
+Knitting & Crochet Supplies,8384,17.23,12.99,4.481,1751795,262100,0.143
+Computers & Tablets,8364,571.87,399.0,4.106,0,250,0.012
+Needlework Supplies,8355,19.29,14.99,4.495,0,128550,0.239
+Bedding,8337,33.16,24.99,4.507,0,2716900,0.648
+Dog Supplies,8325,25.02,17.95,4.387,0,4576650,1.261
+Arts & Crafts Supplies,8313,13.7,10.56,4.523,5101102,1346550,0.168
+Automotive Replacement Parts,8289,24.1,15.54,4.513,0,1809150,4.44
+Vacuum Cleaners & Floor Care,8283,46.45,18.99,4.429,4946208,827450,0.169
+Computer Networking,8250,114.32,31.99,4.131,0,3400,0.024
+Beading & Jewelry Making,8246,15.63,9.99,4.49,473797,1099750,0.315
+Sewing Products,8198,15.03,9.99,4.519,0,1509950,0.976
+Automotive Tools & Equipment,8195,49.34,24.61,4.462,7981819,1681750,1.818
+Home Décor Products,8189,20.24,16.99,4.485,17372441,4073350,1.624
+Cutting Tools,8146,27.5,16.99,4.42,0,215400,0.626
+Wearable Technology,8089,30.92,14.99,4.258,2653222,20400,0.049
+Skin Care Products,8074,21.46,16.95,4.479,1065373,6612150,0.31
+Commercial Door Products,8066,24.02,14.95,4.324,0,21750,0.025
+Toy Figures & Playsets,7973,23.43,18.65,4.619,0,924550,0.063
+Fasteners,7928,15.5,9.99,4.527,0,261200,0.896
+Electrical Equipment,7854,25.11,15.99,4.548,0,404900,0.738
+Industrial Materials,7838,30.16,16.97,4.435,264177,31400,0.421
+Pumps & Plumbing Equipment,7794,45.07,17.03,4.403,0,53600,0.334
+Games & Accessories,7787,26.18,19.79,4.56,0,1452150,0.295
+Craft Supplies & Materials,7777,16.26,11.99,4.516,0,2680800,1.376
+Lab & Scientific Products,7694,31.44,14.99,4.377,0,421600,1.508
+Craft & Hobby Fabric,7665,19.53,14.65,4.506,0,46650,0.026
+Baby & Toddler Feeding Supplies,7649,24.85,16.75,4.437,189483,1782200,0.379
+Shaving & Hair Removal Products,7625,24.36,15.9,4.257,7610040,2180450,0.289
+Additive Manufacturing Products,7619,53.96,19.5,4.263,967991,94100,0.092
+"Arts, Crafts & Sewing Storage",7591,21.78,15.49,4.419,0,197550,0.119
+Kids' Dress Up & Pretend Play,7585,24.08,19.99,4.39,0,812850,0.119
+Welding & Soldering,7563,73.58,25.99,4.401,184,81250,0.106
+"Heating, Cooling & Air Quality",7522,56.94,31.99,4.395,0,1441300,0.625
+Dolls & Accessories,7521,26.45,18.99,4.529,0,616400,0.08
+Novelty Toys & Amusements,7432,16.25,13.89,4.302,0,700700,0.135
+Computers,7409,130.04,36.99,4.409,385984,533550,1.323
+Material Handling Products,7407,48.47,24.98,4.395,0,245650,0.621
+Building Supplies,7360,49.29,30.3,4.442,0,328750,1.046
+Puzzles,7180,20.61,16.99,4.557,0,450600,0.056
+Safety & Security,7157,34.45,19.97,4.41,0,1768700,0.741
+Fish & Aquatic Pets,7093,24.81,15.0,4.281,0,422650,0.183
+Home Appliances,7006,26.67,19.99,4.511,0,2311750,0.856
+Party Supplies,6935,14.22,12.95,4.574,0,2316150,0.26
+"Tricycles, Scooters & Wagons",6888,49.18,29.99,4.329,0,149800,0.363
+Laptop Accessories,6763,38.49,24.9,4.439,0,252350,0.059
+Industrial Power & Hand Tools,6743,44.11,21.47,4.505,0,1139200,1.186
+Baby Care Products,6676,15.38,12.0,4.482,351397,1326750,0.345
+Sports & Fitness,6661,26.9,18.89,4.465,0,4037650,7.251
+Security & Surveillance Equipment,6647,99.87,32.99,4.173,0,19500,0.135
+Kids' Furniture,6568,108.87,69.99,4.311,2187441,219650,0.381
+Women's Watches,6542,84.36,39.89,4.256,1715864,68700,0.046
+RV Parts & Accessories,6476,56.38,27.83,4.438,0,332200,0.371
+GPS & Navigation,6432,71.94,17.99,4.176,0,7750,0.0
+Building Toys,6398,45.39,27.99,4.535,0,280250,0.016
+Vehicle Electronics,6346,103.02,42.49,4.256,0,222300,0.993
+"Nursery Furniture, Bedding & Décor",6331,30.75,19.99,4.515,214483,743400,0.442
+Packaging & Shipping Supplies,6239,50.74,22.16,4.412,0,205850,0.256
+Professional Dental Supplies,6196,24.85,16.99,4.346,0,347850,0.42
+"PlayStation 4 Games, Consoles & Accessories",6188,33.23,22.49,4.313,5769250,172250,0.307
+Camera & Photo,6169,164.66,39.99,4.473,0,85350,0.648
+Data Storage,6120,161.34,32.77,4.239,0,350,0.033
+Beauty Tools & Accessories,6080,15.38,9.99,4.416,5192395,3070700,0.757
+Small Animal Supplies,6011,25.01,16.98,4.161,0,126500,0.299
+Boys' Shoes,5972,42.13,35.4,4.464,34732,39200,0.251
+Scrapbooking & Stamping Supplies,5931,15.49,9.99,4.524,0,500500,0.371
+Food Service Equipment & Supplies,5921,22.68,17.0,4.57,0,1803250,0.844
+Furniture,5829,65.07,44.99,4.418,1055275,883200,0.721
+Kitchen & Bath Fixtures,5796,62.81,26.98,4.406,4465,463450,0.932
+"Nintendo Switch Consoles, Games & Accessories",5760,31.01,22.98,4.422,691337,171800,0.035
+Printmaking Supplies,5734,81.47,22.99,4.31,791997,145050,0.192
+Filtration,5704,66.07,32.52,4.362,0,77650,0.298
+"Xbox Series X & S Consoles, Games & Accessories",5644,39.75,25.99,4.206,0,42300,0.071
+Laptop Bags,5616,53.82,34.99,4.439,0,19200,0.0
+Stuffed Animals & Plush Toys,5398,21.73,19.9,4.61,0,353750,0.056
+"Paint, Wall Treatments & Supplies",5329,24.04,14.49,4.372,0,327650,0.206
+Video Games,5309,55.31,29.99,4.455,12080221,923400,1.601
+Heavy Duty & Commercial Vehicle Equipment,5187,49.93,22.49,4.441,0,12100,0.019
+Measuring & Layout,5163,68.57,21.89,4.375,0,172250,0.194
+Janitorial & Sanitation Supplies,5138,41.52,23.99,4.385,0,965100,0.798
+"PlayStation 5 Consoles, Games & Accessories",5136,36.02,27.51,4.245,36123,23750,0.0
+Virtual Reality Hardware & Accessories,5103,141.38,21.99,4.161,0,1850,0.0
+PC Games & Accessories,5068,60.22,29.99,4.283,0,36850,0.118
+Kitchen & Dining,4882,26.52,16.2,4.558,0,10432300,5.715
+Home Audio & Theater Products,4826,74.37,19.99,4.427,0,42750,0.394
+Baby,4824,18.26,16.99,4.604,0,363350,1.223
+Wellness & Relaxation Products,4758,32.57,19.95,4.379,9183758,1744300,0.862
+Retail Store Fixtures & Equipment,4719,24.21,17.95,4.477,0,247050,0.339
+Kids' Play Cars & Race Cars,4689,23.9,16.99,4.532,0,112550,0.021
+Baby Safety Products,4668,31.21,14.99,4.141,0,391750,0.193
+Sexual Wellness Products,4547,26.41,19.98,4.206,0,1406700,0.88
+Industrial & Scientific,4433,20.01,14.99,4.564,0,7093350,9.113
+Hardware,4421,24.84,13.99,4.476,5821644,293750,1.583
+Sports Nutrition Products,4421,34.25,29.99,4.332,0,3075000,0.86
+Pet Bird Supplies,4396,18.86,13.99,4.141,0,101400,0.205
+"Test, Measure & Inspect",4370,68.96,24.95,4.329,0,143700,0.801
+Kids' Electronics,4295,40.21,26.19,4.116,799,103000,0.116
+Occupational Health & Safety Products,4264,24.44,15.98,4.41,0,234700,0.375
+Vision Products,4258,17.71,14.99,4.233,0,635200,0.611
+Kids' Party Supplies,4241,15.25,13.2,4.501,313189,401550,0.047
+Accessories & Supplies,4226,40.88,18.98,4.482,0,832100,2.958
+Baby Gifts,4098,19.5,15.57,4.568,0,127650,0.146
+Home Lighting & Ceiling Fans,4073,42.13,28.99,4.429,0,82350,0.319
+Oral Care Products,4028,18.79,13.99,4.421,0,3578600,0.521
+Horse Supplies,3864,50.69,34.69,4.259,5690,25050,0.181
+Professional Medical Supplies,3852,26.45,16.95,4.323,0,262850,0.571
+Power Tools & Hand Tools,3852,37.61,19.99,4.52,0,1026200,1.246
+Girls' Accessories,3841,16.6,13.99,4.476,0,46150,0.338
+"Xbox 360 Games, Consoles & Accessories",3808,38.71,24.99,4.21,18916,15400,0.263
+Health Care Products,3791,19.25,14.99,4.445,0,3717050,1.319
+Baby & Child Care Products,3787,21.01,15.99,4.38,0,1028150,0.211
+Boys' Accessories,3660,19.06,15.05,4.479,0,53050,0.492
+Science Education Supplies,3644,108.44,32.99,4.258,0,13550,0.274
+Computer Monitors,3584,231.57,139.95,4.204,1218582,600,0.084
+Reptiles & Amphibian Supplies,3583,25.64,17.15,4.207,4017,85000,0.167
+"Xbox One Games, Consoles & Accessories",3582,32.78,19.99,4.257,0,35900,0.028
+Learning & Education Toys,3575,25.15,19.95,4.46,0,471150,0.336
+Outdoor Recreation,3550,29.0,19.9,4.475,0,1673700,4.225
+Cell Phones & Accessories,3444,25.19,13.99,4.356,0,42950,1.423
+Baby Girls' Clothing & Shoes,3266,18.43,16.19,4.572,0,88900,1.102
+Luggage,3259,115.96,69.99,4.388,1279017,113600,0.092
+Baby Travel Gear,3006,50.17,31.99,4.405,0,191150,0.266
+Beauty & Personal Care,2876,20.66,13.99,4.227,0,205300,0.0
+Child Safety Car Seats & Accessories,2845,38.36,18.99,4.363,1971792,372950,0.527
+Home Use Medical Supplies & Equipment,2734,28.85,18.28,4.388,0,1443550,2.926
+"PlayStation 3 Games, Consoles & Accessories",2699,87.89,27.99,4.209,0,2100,0.0
+Sports & Outdoors,2653,29.22,17.99,4.522,0,2968650,9.763
+Toy Vehicle Playsets,2634,33.31,20.99,4.433,0,50200,0.0
+Baby Diapering Products,2521,23.88,16.95,4.387,0,688750,0.357
+Tablet Replacement Parts,2521,41.54,19.99,3.94,74,0,0.079
+Computer External Components,2507,173.29,52.99,3.935,2027,100,0.0
+Kids' Play Trucks,2438,31.29,23.21,4.47,0,65350,0.0
+Travel Duffel Bags,2400,71.9,39.98,4.46,0,80950,0.083
+"Nintendo DS Games, Consoles & Accessories",2365,37.86,24.99,4.075,0,750,0.042
+Ironing Products,2353,37.4,23.95,4.2,0,336050,0.255
+Baby Strollers & Accessories,2321,71.15,19.99,4.268,0,210100,0.517
+"Wii Games, Consoles & Accessories",2292,31.17,21.0,4.054,0,2550,0.044
+Diet & Sports Nutrition,2291,27.78,23.99,4.359,5236880,2297450,0.873
+Fabric Decorating,2179,30.79,11.99,4.328,644366,67400,0.138
+Baby Activity & Entertainment Products,2010,48.18,36.9,4.396,264,269700,0.299
+Household Supplies,1942,16.86,13.99,4.569,0,4289000,2.626
+Car Electronics & Accessories,1931,34.48,15.01,4.238,0,12700,0.104
+Finger Toys,1883,26.62,15.17,4.286,0,9750,0.053
+Kids' Home Store,1870,30.05,24.87,4.553,3724355,210350,1.765
+Rain Umbrellas,1774,29.26,23.99,4.25,0,154200,0.113
+Electronic Components,1759,26.45,11.9,4.552,0,298600,3.468
+Tools & Home Improvement,1719,33.95,14.99,4.534,0,2143900,13.962
+Travel Tote Bags,1714,27.84,19.99,4.497,0,52900,0.058
+Puppets & Puppet Theaters,1655,26.16,18.04,4.488,0,42000,0.181
+Baby Stationery,1651,12.54,11.99,4.667,0,5800,0.0
+Legacy Systems,1488,43.52,26.99,4.364,0,6900,0.067
+Mac Games & Accessories,1477,51.29,33.99,4.074,0,3100,0.0
+Oils & Fluids,1458,50.02,23.99,4.497,0,72800,0.549
+Toilet Training Products,1403,20.04,17.4,4.314,0,204050,0.57
+"Slot Cars, Race Tracks & Accessories",1365,45.41,34.95,4.477,337074,37200,0.073
+Pregnancy & Maternity Products,1343,32.69,25.99,4.272,1493636,325350,0.521
+Personal Care Products,1301,22.36,15.38,4.487,0,4003700,2.921
+Messenger Bags,1242,47.82,31.99,4.398,0,20100,0.081
+"Nintendo 3DS & 2DS Consoles, Games & Accessories",1192,39.78,26.98,4.274,0,750,0.0
+"Sony PSP Games, Consoles & Accessories",1023,44.12,31.4,4.041,0,500,0.0
+"Wii U Games, Consoles & Accessories",968,41.85,26.0,4.338,457968,12150,0.62
+Suitcases,924,124.56,89.99,4.126,0,17300,0.0
+Perfumes & Fragrances,882,32.28,22.29,4.095,0,110500,0.454
+Automotive Paint & Paint Supplies,842,57.79,23.89,4.123,0,15050,0.475
+Video Projectors,837,172.29,79.99,3.994,0,8100,0.0
+Video Game Consoles & Accessories,770,31.22,14.69,4.335,0,4050,0.0
+Health & Household,724,15.51,12.78,4.568,0,6138000,7.459
+"PlayStation Vita Games, Consoles & Accessories",592,52.64,36.0,4.255,206235,3050,0.845
+eBook Readers & Accessories,581,37.66,15.49,4.312,0,200,0.172
+Kids' Play Trains & Trams,526,33.15,23.49,4.572,0,12200,0.0
+Boys' Watches,492,18.36,16.99,4.21,242791,23800,0.203
+Stationery & Gift Wrapping Supplies,456,13.53,11.99,4.626,0,122350,0.0
+Kids' Play Tractors,455,54.3,39.52,4.503,174006,17450,0.44
+Girls' Watches,447,19.58,17.33,4.276,0,10700,0.224
+Kids' Play Boats,438,121.29,92.95,4.393,20647,3150,0.0
+Girls' School Uniforms,302,18.74,16.89,4.311,0,7250,0.993
+Smart Home: Smart Locks and Entry,295,167.03,139.5,4.194,0,0,0.339
+Computer Servers,286,1561.52,546.89,4.1,0,0,0.0
+Boys' School Uniforms,280,18.55,16.2,4.4,0,1950,0.714
+Smart Home - Heating & Cooling,279,261.73,214.33,4.049,0,11600,0.717
+Smart Home: Security Cameras and Systems,276,121.29,76.99,4.238,2195887,200,1.449
+Kids' Play Buses,274,29.02,21.99,4.45,0,11400,0.0
+Automotive Enthusiast Merchandise,253,34.28,25.98,4.567,0,800,0.0
+Smart Home: WiFi and Networking,234,147.9,103.3,4.219,0,0,0.427
+Smart Home: Plugs and Outlets,226,32.5,23.99,4.14,0,600,0.442
+Smart Home: Home Entertainment,176,397.71,299.99,4.326,0,100,0.568
+Luggage Sets,149,237.56,199.99,4.26,0,4750,0.671
+Smart Home: Lighting,141,58.2,38.69,4.382,0,550,1.418
+Smart Home: Other Solutions,140,113.8,66.99,4.419,0,31300,6.429
+Gift Cards,139,27.27,15.0,4.832,0,0,1.439
+Online Video Game Services,94,41.45,34.99,4.189,0,150,8.511
+Smart Home: Vacuums and Mops,78,344.96,229.99,3.987,0,15550,0.0
+Smart Home: Lawn and Garden,76,158.51,128.35,4.245,4809,12900,1.316
+Smart Home: Voice Assistants and Hubs,50,92.37,38.24,3.907,116572,1000,0.0
+Smart Home: New Smart Devices,42,156.45,79.99,4.095,0,4800,2.381
+Garment Bags,40,86.93,37.95,4.296,0,450,0.0
+Smart Home Thermostats - Compatibility Checker,22,182.52,129.99,3.786,0,0,0.0

@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {"name": "1) Quick trial run", "type": "debugpy", "request": "launch",
+     "program": "${workspaceFolder}/run_pipeline.py", "args": ["--quick"],
+     "cwd": "${workspaceFolder}", "console": "integratedTerminal"},
+    {"name": "2) Full pipeline", "type": "debugpy", "request": "launch",
+     "program": "${workspaceFolder}/run_pipeline.py",
+     "cwd": "${workspaceFolder}", "console": "integratedTerminal"},
+    {"name": "3) Dashboard", "type": "debugpy", "request": "launch",
+     "module": "streamlit", "args": ["run", "dashboard/app.py"],
+     "cwd": "${workspaceFolder}", "console": "integratedTerminal"}
+  ]
+}

@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+data/*.csv
+outputs_tmp/
+.claude/
+.agents/
+.env
+.env.*
